@@ -12,6 +12,10 @@ Design
 Build
 
 - Architecture
+    - Web
+    - Mobile web
+    - Android
+    - iOS/Mac
 - Stack
 - Frameworks
 - Libraries
